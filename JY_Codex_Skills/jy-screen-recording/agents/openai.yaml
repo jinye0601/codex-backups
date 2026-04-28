@@ -1,0 +1,7 @@
+interface:
+  display_name: "JY-Screen-Recording"
+  short_description: "Generate screen recording PowerShell commands."
+  default_prompt: "Use $jy-screen-recording to generate a PowerShell screen recording command with audio, quality, duration, and output filename options."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "JY-course-ppt-note-preparation"
+  short_description: "Expand PPT notes into direct-read teaching scripts."
+  default_prompt: "Use $jy-course-ppt-note-preparation to expand this lecture deck into detailed speaker notes while editing only the notes."
+
+policy:
+  allow_implicit_invocation: true
